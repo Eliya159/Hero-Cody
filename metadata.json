@@ -1,0 +1,6 @@
+{
+  "name": "קודי הגיבור",
+  "description": "משחק ללימוד תכנות ולוגיקה לתלמידי יסודי א'-ו' עם חידות מסלול, התפתחות דמות והתאמה אישית",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
